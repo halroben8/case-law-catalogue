@@ -1,1 +1,1 @@
-{"versionCode": 5, "versionName": "0.5-preview", "notes": "Parity build: the phone app now matches the web Practice App in look and features, and the update check reads this public feed so it can actually check for new versions."}
+{"versionCode": 6, "versionName": "0.6-preview", "notes": "Update-check fix: the app now checks for updates in the background after it opens, with a short timeout, and can never be blocked or stalled by the check -- offline it just reports that it could not check, in Settings, where the Check for updates button also lives."}
